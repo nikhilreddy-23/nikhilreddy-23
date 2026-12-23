@@ -47,8 +47,6 @@ I use GitHub to build projects, practise programming, and continuously improve m
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/nikhilreddy-23
-- LinkedIn: Add your LinkedIn profile URL here
-
 ---
 
 ⭐ Always learning. Always building. Always improving.
